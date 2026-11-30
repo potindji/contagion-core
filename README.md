@@ -2,6 +2,7 @@
 
 ## General folder structure
 
+```text
 contagion-core/                    repo root (Cargo workspace)
 ├── Cargo.toml                     workspace manifest; shared versions and lints
 ├── rust-toolchain.toml            pin the Rust version
@@ -101,3 +102,4 @@ contagion-core/                    repo root (Cargo workspace)
 │   └── benchmarks.md              recorded numbers per milestone
 └── scripts/
     └── make_reference.py          runs the old Python model, saves reference distributions
+```
